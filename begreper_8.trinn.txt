@@ -1,0 +1,148 @@
+Naturlige tall; de positive hele tallene
+Hele tall; de naturlige tallene, null og de negative hele tallene
+Rasjonale tall; tall som kan skrives som en brøk med hele tall i teller og nevner
+Negative tall; tall som er mindre enn null
+Tallinje; en linje der tallene står i rekkefølge med lik avstand
+Siffer; tegnene 0–9 som brukes til å skrive tall
+Posisjonsverdi; verdien et siffer har ut fra plassen det står på
+Partall; hele tall som er delelige med 2
+Oddetall; hele tall som ikke er delelige med 2
+Primtall; et tall større enn 1 som bare er delelig med 1 og seg selv
+Sammensatt tall; et tall større enn 1 som ikke er et primtall
+Faktor; et tall som ganges med et annet tall
+Primfaktorisering; å skrive et tall som et produkt av primtall
+Delelighet; at et tall kan deles på et annet uten rest
+Største felles faktor; det største tallet som går opp i to eller flere tall
+Regnerekkefølge; rekkefølgen regneoperasjoner utføres i (parenteser, potenser, multiplikasjon og divisjon, addisjon og subtraksjon)
+Avrunding; å gjøre et tall enklere ved å runde det opp eller ned til nærmeste tier, hundrer, tidel osv.
+Overslag; en rask og omtrentlig utregning med avrundede tall
+Potens; et tall ganget med seg selv flere ganger (aⁿ = a · a · … · a)
+Grunntall; tallet som ganges med seg selv i en potens (a i aⁿ)
+Eksponent; tallet som viser hvor mange ganger grunntallet ganges med seg selv (n i aⁿ)
+Kvadrattall; et tall ganget med seg selv (n²)
+Kvadratrot; tallet som ganget med seg selv gir det opprinnelige tallet (√a · √a = a)
+Standardform; et tall skrevet som et tall mellom 1 og 10 ganget med en tierpotens (a · 10ⁿ, der 1 ≤ a < 10)
+Fortegnsregler; regler for fortegn ved multiplikasjon og divisjon ((−) · (−) = (+) og (−) · (+) = (−))
+Brøk; en del av en helhet skrevet med teller og nevner (a/b)
+Teller; tallet over brøkstreken, som viser hvor mange deler vi har
+Nevner; tallet under brøkstreken, som viser hvor mange like deler helheten er delt i
+Brøkstrek; streken mellom teller og nevner, som betyr divisjon
+Ekte brøk; en brøk der telleren er mindre enn nevneren
+Uekte brøk; en brøk der telleren er større enn eller lik nevneren
+Blandet tall; et helt tall og en brøk skrevet sammen (2 ½)
+Utvide brøk; å gange teller og nevner med samme tall (a/b = (a · k)/(b · k))
+Forkorte brøk; å dele teller og nevner med samme tall (a/b = (a : k)/(b : k))
+Fellesnevner; en nevner som er lik for flere brøker
+Likeverdige brøker; brøker som har samme verdi selv om de ser forskjellige ut (1/2 = 2/4)
+Addisjon av brøker; brøkene må ha samme nevner, og tellerne legges sammen (a/b + c/b = (a + c)/b)
+Multiplikasjon av brøker; teller ganges med teller og nevner med nevner (a/b · c/d = (a · c)/(b · d))
+Divisjon av brøker; man ganger med den omvendte brøken (a/b : c/d = a/b · d/c)
+Desimaltall; tall med siffer etter komma, som viser deler av en helhet
+Prosent; hundredeler (p % = p/100)
+Prosentregning; å finne hvor mange prosent en del er av en helhet (prosent = del / hel · 100 %)
+Finne delen; å regne ut hvor mye en prosentandel av en helhet er (del = hel · prosent / 100)
+Prosentpoeng; forskjellen mellom to prosenttall (fra 20 % til 25 % er en økning på 5 prosentpoeng)
+Promille; tusendeler (p ‰ = p/1000)
+Andel; hvor stor del noe er av en helhet, oppgitt som brøk, desimaltall eller prosent
+Forhold; en sammenligning av to størrelser ved divisjon (a : b)
+Målestokk; forholdet mellom lengden på et kart eller en tegning og lengden i virkeligheten (målestokk = kartlengde : virkelig lengde)
+Variabel; en bokstav som står for et tall som kan variere
+Ukjent; en bokstav i en likning som står for et tall vi skal finne
+Uttrykk; en kombinasjon av tall, bokstaver og regnetegn uten likhetstegn (3x + 2)
+Ledd; delene i et uttrykk som er skilt med + eller − (3x og 2 i 3x + 2)
+Koeffisient; tallet foran en variabel (3 i 3x)
+Konstant; et ledd uten variabel (2 i 3x + 2)
+Like ledd; ledd med samme variabel og eksponent, som kan slås sammen (2x + 5x = 7x)
+Forenkle; å skrive et uttrykk kortere ved å slå sammen like ledd
+Sette inn verdier; å bytte ut variabler med tall og regne ut
+Likning; to uttrykk med likhetstegn mellom (2x + 3 = 11)
+Løse likning; å finne verdien til den ukjente ved å gjøre det samme på begge sider av likhetstegnet
+Likhetstegn; tegnet som viser at det er like mye på begge sider (=)
+Ulikhet; to uttrykk som sammenlignes med <, >, ≤ eller ≥
+Formel; en regel skrevet med bokstaver og tegn som viser en sammenheng mellom størrelser
+Distributiv lov; å gange et tall med hvert ledd i en parentes (a(b + c) = ab + ac)
+Minus foran parentes; fortegnet til hvert ledd i parentesen snus når parentesen fjernes (−(a − b) = −a + b)
+Kommutativ lov; rekkefølgen spiller ingen rolle ved addisjon og multiplikasjon (a + b = b + a og a · b = b · a)
+Punkt; en nøyaktig plassering uten utstrekning, ofte merket med stor bokstav
+Linje; en rett strek som går uendelig langt i begge retninger
+Linjestykke; en del av en linje mellom to endepunkter
+Stråle; en del av en linje med ett startpunkt som går uendelig langt i én retning
+Vinkel; åpningen mellom to stråler med felles startpunkt, målt i grader
+Spiss vinkel; en vinkel som er mindre enn 90°
+Rett vinkel; en vinkel som er nøyaktig 90°
+Stump vinkel; en vinkel som er mellom 90° og 180°
+Rett linje som vinkel; en vinkel som er 180°
+Toppvinkler; motstående vinkler når to linjer krysser hverandre, og de er like store
+Nabovinkler; to vinkler som ligger inntil hverandre på en rett linje (sum = 180°)
+Parallelle linjer; linjer som har lik avstand overalt og aldri krysser hverandre
+Normal; en linje som står vinkelrett på en annen linje (90°)
+Trekant; en mangekant med tre sider og tre hjørner
+Likesidet trekant; en trekant der alle sidene og alle vinklene er like (hver vinkel = 60°)
+Likebeint trekant; en trekant med to like lange sider og to like store vinkler
+Rettvinklet trekant; en trekant med én vinkel på 90°
+Kvadrat; en firkant med fire like lange sider og fire rette vinkler
+Rektangel; en firkant med fire rette vinkler og motstående sider like lange
+Parallellogram; en firkant der motstående sider er parallelle og like lange
+Rombe; et parallellogram der alle sidene er like lange
+Trapes; en firkant der to av sidene er parallelle
+Mangekant; en lukket figur med rette sider
+Diagonal; et linjestykke mellom to hjørner som ikke ligger ved siden av hverandre
+Høyde; den vinkelrette avstanden fra grunnlinjen til motstående hjørne eller side
+Grunnlinje; siden i en figur som høyden måles ut fra
+Omkrets; lengden rundt en figur (summen av alle sidene)
+Areal; størrelsen på flaten inne i en figur, målt i kvadratenheter
+Vinkelsum i trekant; summen av vinklene i en trekant (180°)
+Vinkelsum i firkant; summen av vinklene i en firkant (360°)
+Vinkelsum i mangekant; summen av vinklene i en mangekant med n sider ((n − 2) · 180°)
+Areal av rektangel; grunnlinje ganger høyde (A = g · h)
+Areal av parallellogram; grunnlinje ganger høyde (A = g · h)
+Areal av trekant; grunnlinje ganger høyde delt på to (A = g · h / 2)
+Areal av trapes; summen av de parallelle sidene ganger høyden delt på to (A = (a + b) · h / 2)
+Sirkel; alle punkter som har samme avstand fra sentrum
+Sentrum; midtpunktet i en sirkel
+Radius; avstanden fra sentrum til sirkelbuen (r = d / 2)
+Diameter; et linjestykke gjennom sentrum fra side til side av sirkelen (d = 2r)
+Korde; et linjestykke mellom to punkter på sirkelbuen
+Pi; forholdet mellom omkretsen og diameteren i en sirkel (π ≈ 3,14)
+Omkrets av sirkel; lengden rundt sirkelen (O = 2πr = πd)
+Areal av sirkel; flaten inne i sirkelen (A = πr²)
+Speiling; å flytte en figur slik at den blir et speilbilde om en linje
+Rotasjon; å dreie en figur et antall grader om et punkt
+Parallellforskyvning; å flytte en figur i en bestemt retning og lengde uten å dreie den
+Symmetri; at en figur kan deles slik at de to delene er speilbilder av hverandre
+Konstruksjon; å tegne nøyaktige figurer med passer og linjal
+Lengdeenheter; enheter for lengde (1 m = 10 dm = 100 cm = 1000 mm, 1 km = 1000 m)
+Arealenheter; enheter for areal (1 m² = 100 dm² = 10 000 cm²)
+Volumenheter; enheter for volum (1 dm³ = 1 L, 1 m³ = 1000 dm³)
+Masse; hvor tungt noe er, målt i gram, kilogram og tonn (1 kg = 1000 g)
+Fart; hvor langt noe beveger seg per tidsenhet (fart = strekning / tid)
+Observasjon; én enkelt verdi som er samlet inn
+Datasett; alle observasjonene som er samlet inn
+Frekvens; hvor mange ganger en verdi forekommer
+Relativ frekvens; frekvensen sett i forhold til totalt antall observasjoner (relativ frekvens = frekvens / totalt antall)
+Kumulativ frekvens; summen av frekvensene opp til og med en bestemt verdi
+Gjennomsnitt; summen av observasjonene delt på antall observasjoner (gjennomsnitt = sum / antall)
+Median; den midterste verdien når observasjonene står i stigende rekkefølge
+Typetall; verdien som forekommer flest ganger
+Variasjonsbredde; forskjellen mellom største og minste verdi (variasjonsbredde = største verdi − minste verdi)
+Søylediagram; et diagram der verdiene vises som søyler
+Linjediagram; et diagram der punkter bindes sammen med linjer, ofte for å vise utvikling over tid
+Sektordiagram; et sirkeldiagram der hver del viser en andel av helheten
+Utfall; et mulig resultat av et forsøk
+Utfallsrom; alle mulige utfall i et forsøk
+Hendelse; ett eller flere utfall vi er interessert i
+Sannsynlighet; hvor sannsynlig det er at en hendelse inntreffer (P(A) = gunstige utfall / mulige utfall)
+Sikker hendelse; en hendelse som alltid skjer (P = 1)
+Umulig hendelse; en hendelse som aldri kan skje (P = 0)
+Koordinatsystem; to tallinjer som står vinkelrett på hverandre og brukes til å angi plassering
+x-akse; den vannrette aksen i koordinatsystemet
+y-akse; den loddrette aksen i koordinatsystemet
+Origo; punktet der aksene krysser hverandre (0, 0)
+Koordinater; et tallpar som angir plasseringen til et punkt ((x, y))
+Kvadranter; de fire delene koordinatsystemet deles inn i av aksene
+Verditabell; en tabell som viser sammenhørende verdier av x og y
+Proporsjonalitet; to størrelser som vokser i samme forhold (y = k · x)
+Algoritme; en nøyaktig fremgangsmåte steg for steg for å løse et problem
+Løkke; en del av et program som gjentas flere ganger
+Vilkår; en betingelse som bestemmer hva programmet skal gjøre (hvis–ellers)
+Feilsøking; å finne og rette feil i et program
