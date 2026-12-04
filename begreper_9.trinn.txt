@@ -1,0 +1,111 @@
+Irrasjonale tall; tall som ikke kan skrives som en brøk med hele tall, og som har uendelig mange desimaler uten mønster (√2, π)
+Reelle tall; alle rasjonale og irrasjonale tall til sammen
+Potensregel for multiplikasjon; potenser med samme grunntall ganges ved å legge sammen eksponentene (aᵐ · aⁿ = aᵐ⁺ⁿ)
+Potensregel for divisjon; potenser med samme grunntall deles ved å trekke fra eksponentene (aᵐ / aⁿ = aᵐ⁻ⁿ)
+Potens av potens; en potens opphøyd i en ny eksponent får eksponentene ganget sammen ((aᵐ)ⁿ = aᵐ·ⁿ)
+Potens av produkt; hver faktor i produktet opphøyes i eksponenten ((a · b)ⁿ = aⁿ · bⁿ)
+Potens av brøk; teller og nevner opphøyes hver for seg ((a/b)ⁿ = aⁿ/bⁿ)
+Null som eksponent; ethvert tall unntatt null opphøyd i null er lik 1 (a⁰ = 1)
+Negativ eksponent; en negativ eksponent betyr den omvendte verdien (a⁻ⁿ = 1/aⁿ)
+Standardform med negativ eksponent; svært små tall skrevet med negativ tierpotens (0,0035 = 3,5 · 10⁻³)
+Kvadratrot av produkt; roten av et produkt er produktet av røttene (√(a · b) = √a · √b)
+Faktorisere uttrykk; å skrive et uttrykk som et produkt ved å sette felles faktor utenfor parentes (6x + 9 = 3(2x + 3))
+Gange sammen parenteser; hvert ledd i den første parentesen ganges med hvert ledd i den andre ((a + b)(c + d) = ac + ad + bc + bd)
+Første kvadratsetning; kvadratet av en sum ((a + b)² = a² + 2ab + b²)
+Andre kvadratsetning; kvadratet av en differanse ((a − b)² = a² − 2ab + b²)
+Konjugatsetningen; produktet av en sum og en differanse av de samme leddene ((a + b)(a − b) = a² − b²)
+Algebraisk brøk; en brøk med variabler i teller eller nevner (x/3 eller 2/x)
+Likning med brøk; en likning der man ganger alle ledd med fellesnevneren for å fjerne brøkene
+Likning med parenteser; en likning der man først løser opp parentesene og så samler like ledd
+Sette prøve; å sette løsningen inn i likningen for å kontrollere at venstre side blir lik høyre side
+Løse ulikhet; å finne alle verdier som gjør ulikheten sann, der ulikhetstegnet snus ved ganging eller deling med et negativt tall
+Omforme formel; å løse en formel med hensyn på en annen størrelse (s = v · t gir t = s / v)
+Funksjon; en sammenheng der hver x-verdi gir nøyaktig én y-verdi (y = f(x))
+Funksjonsuttrykk; formelen som viser hvordan y regnes ut fra x (f(x) = 2x + 1)
+Funksjonsverdi; verdien funksjonen har for en bestemt x (f(3))
+Graf; tegningen av en funksjon i et koordinatsystem
+Uavhengig variabel; størrelsen vi velger verdier for, vanligvis x
+Avhengig variabel; størrelsen som avhenger av den uavhengige variabelen, vanligvis y
+Lineær funksjon; en funksjon der grafen er en rett linje (y = ax + b)
+Stigningstall; hvor mye y endrer seg når x øker med 1 (a = (y₂ − y₁) / (x₂ − x₁))
+Konstantledd; der grafen skjærer y-aksen (b i y = ax + b)
+Skjæringspunkt; punktet der to grafer eller en graf og en akse krysser hverandre
+Nullpunkt; x-verdien der grafen skjærer x-aksen (f(x) = 0)
+Proporsjonale størrelser; to størrelser der forholdet mellom dem er konstant, og grafen er en rett linje gjennom origo (y = k · x)
+Omvendt proporsjonale størrelser; to størrelser der produktet er konstant, så den ene minker når den andre øker (x · y = k eller y = k / x)
+Hyperbel; grafen til en omvendt proporsjonal sammenheng
+Proporsjonalitetskonstant; det faste tallet k i en proporsjonal eller omvendt proporsjonal sammenheng
+Grafisk løsning; å finne svaret på en likning ved å lese av skjæringspunktet mellom grafer
+Pytagoras' setning; i en rettvinklet trekant er summen av kvadratene av katetene lik kvadratet av hypotenusen (a² + b² = c²)
+Katet; en av de to korteste sidene i en rettvinklet trekant, som danner den rette vinkelen
+Hypotenus; den lengste siden i en rettvinklet trekant, motsatt den rette vinkelen
+Pytagoreiske tripler; tre hele tall som passer i Pytagoras' setning (3, 4, 5)
+Formlike figurer; figurer med samme form og like store vinkler, der samsvarende sider har samme forhold
+Samsvarende sider; sider som ligger på samme plass i to formlike figurer
+Forholdet mellom formlike figurer; samsvarende sider har samme forhold (a₁ / a₂ = b₁ / b₂)
+Kongruente figurer; figurer som har samme form og samme størrelse
+Målestokk og areal; når lengdene forstørres med k, forstørres arealet med k² (A₂ = k² · A₁)
+Prisme; en romfigur med to like og parallelle endeflater og rektangulære sideflater
+Rett prisme; et prisme der sideflatene står vinkelrett på grunnflaten
+Grunnflate; flaten en romfigur står på, brukt til å regne ut volum (G)
+Volum; hvor mye plass en romfigur tar, målt i kubikkenheter
+Overflate; summen av arealet av alle flatene til en romfigur
+Volum av rett prisme; grunnflate ganger høyde (V = G · h)
+Volum av kube; side ganger side ganger side (V = s³)
+Volum av rett firkantet prisme; lengde ganger bredde ganger høyde (V = l · b · h)
+Sylinder; en romfigur med to like sirkler som endeflater
+Volum av sylinder; arealet av grunnsirkelen ganger høyden (V = πr² · h)
+Overflate av sylinder; to sirkler pluss en rektangulær sideflate (O = 2πr² + 2πr · h)
+Pyramide; en romfigur med en mangekant som grunnflate og trekantede sideflater som møtes i en topp
+Volum av pyramide; en tredjedel av grunnflate ganger høyde (V = G · h / 3)
+Kjegle; en romfigur med en sirkel som grunnflate og en spiss topp
+Volum av kjegle; en tredjedel av grunnflate ganger høyde (V = πr² · h / 3)
+Kule; en romfigur der alle punktene på overflaten har samme avstand fra sentrum
+Volum av kule; (V = 4πr³ / 3)
+Overflate av kule; (O = 4πr²)
+Utbretting; en romfigur brettet ut til en flat figur, som brukes til å finne overflaten
+Volumenheter og liter; sammenhengen mellom kubikkenheter og liter (1 cm³ = 1 mL, 1 m³ = 1000 L)
+Vekstfaktor; tallet man ganger med for å finne ny verdi etter en prosentvis endring (vekstfaktor = 1 ± p/100)
+Prosentvis økning; ny verdi finnes ved å gange med en vekstfaktor større enn 1 (ny verdi = gammel verdi · (1 + p/100))
+Prosentvis nedgang; ny verdi finnes ved å gange med en vekstfaktor mindre enn 1 (ny verdi = gammel verdi · (1 − p/100))
+Finne opprinnelig verdi; å dele ny verdi på vekstfaktoren (opprinnelig verdi = ny verdi / vekstfaktor)
+Prosentvis endring; endringen sett i forhold til den opprinnelige verdien (endring i % = (ny − gammel) / gammel · 100 %)
+Gjentatt prosentvis endring; samme vekstfaktor brukes flere ganger (ny verdi = startverdi · vekstfaktorⁿ)
+Rente; prosentandelen man får for å spare eller betaler for å låne penger
+Renters rente; renten legges til beløpet, slik at man får rente av renten (K = K₀ · (1 + r/100)ⁿ)
+Moms; merverdiavgift som legges på prisen på varer og tjenester (pris med moms = pris uten moms · 1,25)
+Rabatt; et prisavslag, ofte oppgitt i prosent
+Budsjett; en oversikt over planlagte inntekter og utgifter
+Regnskap; en oversikt over faktiske inntekter og utgifter
+Brutto lønn; lønnen før skatt er trukket
+Netto lønn; lønnen etter at skatt er trukket
+Skatt; en del av inntekten som betales til fellesskapet
+Valuta; pengeenheten i et land
+Valutakurs; prisen på en annen valuta oppgitt i norske kroner (beløp i NOK = beløp i valuta · kurs)
+Enhetspris; prisen per enhet, brukt til å sammenligne priser (pris per enhet = totalpris / antall enheter)
+Sammensatt forsøk; et forsøk som består av flere delforsøk etter hverandre
+Valgtre; en tegning med greiner som viser alle mulige utfall i et sammensatt forsøk
+Krysstabell; en tabell som viser alle kombinasjoner av utfall i to forsøk
+Uavhengige hendelser; hendelser der utfallet av den ene ikke påvirker den andre
+Avhengige hendelser; hendelser der utfallet av den ene påvirker sannsynligheten for den andre
+Produktsetningen; sannsynligheten for at to uavhengige hendelser begge inntreffer (P(A og B) = P(A) · P(B))
+Komplementær hendelse; hendelsen at A ikke inntreffer (P(ikke A) = 1 − P(A))
+Addisjonssetningen; sannsynligheten for at A eller B inntreffer når de ikke kan skje samtidig (P(A eller B) = P(A) + P(B))
+Med tilbakelegging; et trekk der det som trekkes legges tilbake før neste trekk
+Uten tilbakelegging; et trekk der det som trekkes ikke legges tilbake, så sannsynlighetene endres
+Simulering; å etterligne et forsøk mange ganger, for eksempel med et program, for å finne en omtrentlig sannsynlighet
+Store talls lov; jo flere ganger et forsøk gjentas, desto nærmere kommer den relative frekvensen den teoretiske sannsynligheten
+Klassedelt materiale; observasjoner gruppert i intervaller
+Klassebredde; avstanden mellom nedre og øvre grense i en klasse
+Klassemidtpunkt; midten av en klasse (klassemidtpunkt = (nedre grense + øvre grense) / 2)
+Histogram; et søylediagram for klassedelt materiale der søylene står inntil hverandre
+Kvartiler; verdiene som deler et ordnet datasett i fire like store deler
+Kvartilbredde; forskjellen mellom øvre og nedre kvartil (kvartilbredde = Q₃ − Q₁)
+Spredningsmål; et mål på hvor spredt observasjonene er, for eksempel variasjonsbredde og kvartilbredde
+Sentralmål; et mål på midten i et datasett, for eksempel gjennomsnitt, median og typetall
+Regneark; et digitalt verktøy med celler der man kan skrive tall og formler
+Celle; en rute i et regneark med en adresse som A1
+Cellereferanse; en henvisning til en celle i en formel (=A1+B1)
+Funksjon i programmering; en navngitt bit kode som kan brukes flere ganger
+Liste; en samling av flere verdier lagret i én variabel
+Tilfeldig tall; et tall som programmet trekker tilfeldig, ofte brukt i simuleringer

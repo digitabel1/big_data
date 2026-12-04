@@ -1,0 +1,86 @@
+Likningssett; to eller flere likninger med to eller flere ukjente som skal være sanne samtidig
+Innsettingsmetoden; å løse den ene likningen med hensyn på én ukjent og sette uttrykket inn i den andre likningen
+Addisjonsmetoden; å legge sammen eller trekke fra likningene slik at én ukjent forsvinner
+Grafisk løsning av likningssett; løsningen er skjæringspunktet mellom de to linjene
+Andregradsuttrykk; et uttrykk der den høyeste potensen av variabelen er 2 (ax² + bx + c)
+Andregradslikning; en likning der den høyeste potensen av den ukjente er 2 (ax² + bx + c = 0)
+Ren andregradslikning; en andregradslikning uten førstegradsledd (x² = k gir x = ±√k)
+Andregradslikning uten konstantledd; løses ved å sette x utenfor parentes (ax² + bx = 0 gir x(ax + b) = 0)
+Produktregelen for null; et produkt er null bare hvis minst én av faktorene er null (a · b = 0 gir a = 0 eller b = 0)
+Faktorisere med kvadratsetningene; å skrive et uttrykk som et produkt ved å bruke kvadratsetningene baklengs (x² − 9 = (x + 3)(x − 3))
+Forkorte rasjonale uttrykk; å faktorisere teller og nevner og stryke like faktorer ((x² − 4)/(x + 2) = x − 2)
+Andregradsfunksjon; en funksjon der grafen er en parabel (f(x) = ax² + bx + c)
+Parabel; den U-formede grafen til en andregradsfunksjon
+Toppunkt; det høyeste punktet på en graf
+Bunnpunkt; det laveste punktet på en graf
+Symmetrilinje; den loddrette linjen som deler parabelen i to like halvdeler (x = −b / 2a)
+Grafens form og a; parabelen vender opp når a er positiv og ned når a er negativ
+Eksponentialfunksjon; en funksjon der variabelen står i eksponenten, brukt om vekst med fast prosent (f(x) = a · bˣ)
+Eksponentiell vekst; en størrelse som øker med samme prosent i hver periode (b > 1)
+Eksponentiell nedgang; en størrelse som minker med samme prosent i hver periode (0 < b < 1)
+Lineær vekst; en størrelse som øker med samme antall i hver periode (y = ax + b)
+Startverdi; verdien en funksjon har når x er null (a i f(x) = a · bˣ)
+Fordoblingstid; tiden det tar før en størrelse som vokser eksponentielt, har blitt dobbelt så stor
+Halveringstid; tiden det tar før en størrelse som minker eksponentielt, har blitt halvert
+Ikke-lineær funksjon; en funksjon der grafen ikke er en rett linje
+Definisjonsmengde; alle x-verdiene funksjonen er definert for (Df)
+Verdimengde; alle y-verdiene funksjonen kan få (Vf)
+Gjennomsnittlig vekstfart; hvor mye funksjonen endrer seg i gjennomsnitt per enhet mellom to x-verdier ((f(x₂) − f(x₁)) / (x₂ − x₁))
+Matematisk modell; en funksjon eller formel som beskriver en situasjon fra virkeligheten
+Regresjon; å finne en funksjon som passer best til en samling datapunkter, for eksempel i et digitalt verktøy
+Modellens gyldighet; hvilke verdier en modell gir fornuftige svar for
+Spesiell trekant 45-45-90; en likebeint rettvinklet trekant der hypotenusen er √2 ganger kateten (c = a√2)
+Spesiell trekant 30-60-90; en halv likesidet trekant der den korteste kateten er halvparten av hypotenusen (a = c/2 og b = (c/2)√3)
+Høyde i likesidet trekant; finnes med Pytagoras' setning (h = (s/2)√3)
+Avstand mellom to punkter; finnes med Pytagoras' setning i koordinatsystemet (d = √((x₂ − x₁)² + (y₂ − y₁)²))
+Sirkelbue; en del av sirkelens omkrets
+Buelengde; lengden av en sirkelbue med sentralvinkel v (b = v/360° · 2πr)
+Sirkelsektor; en «kakebit» av en sirkel avgrenset av to radier og en bue
+Areal av sirkelsektor; en del av sirkelarealet bestemt av sentralvinkelen (A = v/360° · πr²)
+Sentralvinkel; en vinkel med toppunkt i sirkelens sentrum
+Periferivinkel; en vinkel med toppunkt på sirkelbuen, som er halvparten av sentralvinkelen som spenner over samme bue
+Tangent; en linje som berører sirkelen i nøyaktig ett punkt og står vinkelrett på radien der
+Omskrevet sirkel; en sirkel som går gjennom alle hjørnene i en mangekant
+Innskrevet sirkel; en sirkel som berører alle sidene i en mangekant fra innsiden
+Sammensatte figurer; figurer som er satt sammen av flere enkle figurer, der areal og volum finnes del for del
+Perspektivtegning; en tegning som viser dybde ved hjelp av forsvinningspunkt
+Forsvinningspunkt; punktet der parallelle linjer ser ut til å møtes i en perspektivtegning
+Horisontlinje; den vannrette linjen i en perspektivtegning der forsvinningspunktene ligger
+Målestokk og volum; når lengdene forstørres med k, forstørres volumet med k³ (V₂ = k³ · V₁)
+Lån; penger man låner og betaler tilbake med renter
+Avdrag; den delen av en innbetaling som nedbetaler selve lånet
+Terminbeløp; det totale beløpet som betales hver gang (terminbeløp = avdrag + renter)
+Serielån; et lån der avdraget er likt hver gang, så terminbeløpet blir mindre over tid (avdrag = lånebeløp / antall terminer)
+Annuitetslån; et lån der terminbeløpet er likt hver gang, mens rente og avdrag fordeles ulikt over tid
+Nominell rente; den oppgitte årlige renten på et lån uten gebyrer
+Effektiv rente; den reelle årlige kostnaden ved et lån inkludert gebyrer og renters rente
+Forbrukslån; et lån uten sikkerhet, ofte med høy rente
+Kredittkort; et betalingskort som gir lån, og som har høy rente om regningen ikke betales i tide
+Gebyr; en fast avgift som betales for en tjeneste, for eksempel etablering av et lån
+Prisindeks; et tall som viser prisutviklingen sammenlignet med et basisår (indeks = pris / pris i basisår · 100)
+Konsumprisindeks; en indeks som viser prisutviklingen på varer og tjenester som husholdninger kjøper
+Reallønn; lønn justert for prisstigning (reallønn = lønn / indeks · 100)
+Kroneverdi; hvor mye én krone er verdt sammenlignet med basisåret (kroneverdi = 100 / indeks)
+Inflasjon; at prisene generelt stiger over tid
+Kombinatorikk; å telle hvor mange mulige kombinasjoner eller rekkefølger det finnes
+Multiplikasjonsprinsippet; antall kombinasjoner finnes ved å gange antall muligheter i hvert valg (m · n)
+Ordnet utvalg; et utvalg der rekkefølgen har betydning
+Uordnet utvalg; et utvalg der rekkefølgen ikke har betydning
+Fakultet; produktet av alle hele tall fra 1 opp til n, som gir antall rekkefølger for n ting (n! = n · (n − 1) · … · 2 · 1)
+Betinget sannsynlighet; sannsynligheten for A når vi vet at B har inntruffet (P(A | B))
+Uniform sannsynlighetsmodell; en modell der alle utfallene er like sannsynlige
+Ikke-uniform sannsynlighetsmodell; en modell der utfallene har ulik sannsynlighet
+Standardavvik; et mål på hvor mye observasjonene i gjennomsnitt avviker fra gjennomsnittet
+Utvalg; en del av en populasjon som undersøkes
+Populasjon; hele gruppen man ønsker å si noe om
+Representativt utvalg; et utvalg som ligner populasjonen og gir pålitelige resultater
+Spørreundersøkelse; en undersøkelse der man samler inn data ved å stille spørsmål
+Feilkilde; noe som kan gjøre resultatene i en undersøkelse misvisende
+Misvisende diagram; et diagram som gir feil inntrykk, for eksempel fordi aksen ikke starter på null
+Korrelasjon; en sammenheng der to størrelser endrer seg samtidig
+Kausalitet; at en endring i én størrelse faktisk er årsaken til endringen i en annen
+Spredningsdiagram; et diagram der datapunkter tegnes i et koordinatsystem for å vise sammenhengen mellom to størrelser
+Parameter; en verdi i en modell eller et program som kan endres for å se hvordan resultatet påvirkes
+Nøstet løkke; en løkke inne i en annen løkke
+Modellering med programmering; å bruke et program til å beregne og utforske en modell steg for steg
+Returverdi; verdien en funksjon i et program sender tilbake etter at den er kjørt
