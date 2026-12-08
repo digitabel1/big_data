@@ -1,0 +1,53 @@
+Likningssett; to eller flere likninger med to eller flere ukjente som skal være sanne samtidig
+Andregradslikning; en likning der den høyeste potensen av den ukjente er 2 (ax² + bx + c = 0)
+Parabel; den U-formede grafen til en andregradsfunksjon
+Toppunkt; det høyeste punktet på en graf
+Bunnpunkt; det laveste punktet på en graf
+Eksponentialfunksjon; en funksjon der variabelen står i eksponenten, brukt om vekst med fast prosent (f(x) = a · bˣ)
+Matematisk modell; en funksjon eller formel som beskriver en situasjon fra virkeligheten
+Regresjon; å finne en funksjon som passer best til en samling datapunkter, for eksempel i et digitalt verktøy
+Sirkelsektor; en «kakebit» av en sirkel avgrenset av to radier og en bue
+Tangent; en linje som berører sirkelen i nøyaktig ett punkt og står vinkelrett på radien der
+Sammensatte figurer; figurer som er satt sammen av flere enkle figurer, der areal og volum finnes del for del
+Lån; penger man låner og betaler tilbake med renter
+Avdrag; den delen av en innbetaling som nedbetaler selve lånet
+Terminbeløp; det totale beløpet som betales hver gang (terminbeløp = avdrag + renter)
+Serielån; et lån der avdraget er likt hver gang, så terminbeløpet blir mindre over tid (avdrag = lånebeløp / antall terminer)
+Annuitetslån; et lån der terminbeløpet er likt hver gang, mens rente og avdrag fordeles ulikt over tid
+Nominell rente; den oppgitte årlige renten på et lån uten gebyrer
+Effektiv rente; den reelle årlige kostnaden ved et lån inkludert gebyrer og renters rente
+Forbrukslån; et lån uten sikkerhet, ofte med høy rente
+Kredittkort; et betalingskort som gir lån, og som har høy rente om regningen ikke betales i tide
+Gebyr; en fast avgift som betales for en tjeneste, for eksempel etablering av et lån
+Prisindeks; et tall som viser prisutviklingen sammenlignet med et basisår (indeks = pris / pris i basisår · 100)
+Kroneverdi; hvor mye én krone er verdt sammenlignet med basisåret (kroneverdi = 100 / indeks)
+Kombinatorikk; å telle hvor mange mulige kombinasjoner eller rekkefølger det finnes
+Multiplikasjonsprinsippet; antall kombinasjoner finnes ved å gange antall muligheter i hvert valg (m · n)
+Ordnet utvalg; et utvalg der rekkefølgen har betydning
+Uordnet utvalg; et utvalg der rekkefølgen ikke har betydning
+Fakultet; produktet av alle hele tall fra 1 opp til n, som gir antall rekkefølger for n ting (n! = n · (n − 1) · … · 2 · 1)
+Standardavvik; et mål på hvor mye observasjonene i gjennomsnitt avviker fra gjennomsnittet
+Kvadratrot; tallet som ganget med seg selv gir et bestemt tall (√a).
+Faktorisering; å skrive et tall eller uttrykk som et produkt av faktorer.
+Oddetall; et heltall som ikke er delelig med 2.
+Partall; et heltall som er delelig med 2.
+Primtall; et tall som bare er delelig med 1 og seg selv.
+Sammensatte tall; et tall som har flere faktorer enn 1 og seg selv.
+Monom; et algebraisk uttrykk med ett ledd (f.eks. 3x).
+Polynom; et algebraisk uttrykk med flere ledd (f.eks. x² + 3x − 2).
+Parentesuttrykk; et uttrykk der deler er samlet i parenteser.
+Første kvadratsetning; kvadratet av summen av to ledd ((a + b)² = a² + 2ab + b²).
+Andre kvadratsetning; kvadratet av differansen av to ledd ((a − b)² = a² − 2ab + b²).
+Konjugatsetning; produktet av summen og differansen av to ledd ((a + b)(a − b) = a² − b²).
+Grafisk løsning; å finne løsninger ved hjelp av en graf.
+Areal; hvor stor flate en figur dekker (A = l · b).
+Omkrets; lengden rundt en figur (O = summen av sidene).
+Volum; hvor mye plass en figur tar (V = l · b · h).
+Sirkelsegment; området mellom en rett linje i sirkelen og sirkelbuen.
+Koordinatsystem; et system for å plassere punkter ved hjelp av x- og y-akse.
+Stigningstall; hvor mye grafen stiger eller synker per enhet mot høyre (a i y = ax + b).
+Konstantledd; tallet der grafen krysser y-aksen (b i y = ax + b).
+Brøkfunksjon; en funksjon der variabelen står i nevneren (f(x) = a/x).
+Hyperbel; grafen til en brøkfunksjon (f.eks. y = 1/x).
+y-akse: den loddrette aksen i et koordinatsystem.
+x-akse: den vannrette aksen i et koordinatsystem.
