@@ -49,5 +49,5 @@ Stigningstall; hvor mye grafen stiger eller synker per enhet mot høyre (a i y =
 Konstantledd; tallet der grafen krysser y-aksen (b i y = ax + b).
 Brøkfunksjon; en funksjon der variabelen står i nevneren (f(x) = a/x).
 Hyperbel; grafen til en brøkfunksjon (f.eks. y = 1/x).
-y-akse: den loddrette aksen i et koordinatsystem.
-x-akse: den vannrette aksen i et koordinatsystem.
+y-akse; den loddrette aksen i et koordinatsystem.
+x-akse; den vannrette aksen i et koordinatsystem.
